@@ -15,6 +15,18 @@ fn test_cli_help() {
 }
 
 #[test]
+fn test_cli_version() {
+    let output = Command::new(env!("CARGO_BIN_EXE_milo"))
+        .arg("--version")
+        .output()
+        .expect("Failed to execute milo CLI");
+
+    assert!(output.status.success());
+    let stdout = String::from_utf8_lossy(&output.stdout);
+    assert!(stdout.contains("milo 0.1.0"));
+}
+
+#[test]
 fn test_cli_verify_multiplier2() {
     let output = Command::new(env!("CARGO_BIN_EXE_milo"))
         .args([

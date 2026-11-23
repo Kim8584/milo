@@ -15,6 +15,7 @@ use serde::{Deserialize, Serialize};
 
 #[derive(Parser)]
 #[command(name = "milo")]
+#[command(version)]
 #[command(about = "Milo: Proof-to-Move compiler for Aptos Groth16 (BN254) verifiers", long_about = None)]
 struct Cli {
     #[command(subcommand)]
