@@ -4,6 +4,10 @@ version = "0.1.0"
 edition = "2021"
 description = "Proof-to-Move compiler for turning Circom/snarkjs Groth16 verification keys into gas-optimized Aptos Move verifiers"
 license = "Apache-2.0"
+repository = "https://github.com/Kim8584/milo"
+readme = "README.md"
+keywords = ["aptos", "move", "zero-knowledge", "groth16", "circom"]
+categories = ["cryptography", "command-line-utilities"]
 
 [dependencies]
 ark-bn254 = "0.4.0"

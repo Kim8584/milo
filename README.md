@@ -102,3 +102,9 @@ See [docs/benchmarks.md](docs/benchmarks.md) for full gas and scaling details.
 - [x] **Circom / snarkjs Groth16 (BN254)** — CLI generator (`verify` & `generate`), precomputed prepared verification, negative test suite.
 - [ ] **TypeScript / Aptos SDK integration** — One-command `circom -> proof -> aptos deploy`.
 - [ ] **Noir (UltraHonk)** — Planned automated verifier generator for Aptos Move.
+
+---
+
+## Contributing
+
+Contributions are welcome! Please check [CONTRIBUTING.md](CONTRIBUTING.md) for development setup, testing, and contribution guidelines.
